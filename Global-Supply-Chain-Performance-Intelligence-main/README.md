@@ -194,8 +194,8 @@ The dashboards highlight critical improvement areas  particularly OTIF performan
 
 ## Author and Contact
 
-**Supesh**  
+**Vivek Ingle**  
 Data Analyst | Python | SQL | Power BI | Excel | Supply Chain Analytics  
 
-📧 Email: supeshmurhekar993@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/supesh-murhekar-792b45253/
+📧 Email: inglevivek2003@gmail.com  
+🔗 LinkedIn: (https://www.linkedin.com/in/vivek-ingle/)
